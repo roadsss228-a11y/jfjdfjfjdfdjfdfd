@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Multiapp</string>
+    <string name="title_activity_main">Multiapp</string>
+    <string name="package_name">com.example.multiapp</string>
+    <string name="custom_url_scheme">com.example.multiapp</string>
+</resources>

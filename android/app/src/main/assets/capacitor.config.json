@@ -1,0 +1,5 @@
+{
+	"appId": "com.example.multiapp",
+	"appName": "Multiapp",
+	"webDir": "dist"
+}
